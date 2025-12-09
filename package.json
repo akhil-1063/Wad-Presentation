@@ -1,0 +1,22 @@
+{
+    "name": "project",
+    "version": "1.0.0",
+    "description": "Asynchronous Programming in Node.js with Mocha + Chai tests (Callbacks, Error-first Callbacks, Promises, Async/Await)",
+    "main": "index.js",
+    "scripts": {
+      "test": "npx mocha --colors",
+      "test:callbacks": "npx mocha test/sendEmail.test.js --colors",
+      "test:error": "npx mocha test/readConfig.test.js --colors",
+      "test:promises": "npx mocha test/promises.api.test.js --colors",
+      "test:async": "npx mocha test/asyncAwait.report.test.js --colors"
+    },
+    "devDependencies": {
+      "mocha": "^11.7.5"
+    },
+    "dependencies": {
+      "chai": "^6.2.1"
+    },
+    "author": "",
+    "license": "ISC"
+  }
+  
